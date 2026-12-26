@@ -1,0 +1,95 @@
+<div class="form-container">
+
+  <h2>
+    {{ isEditMode ? 'Edit Student' : 'Add Student' }}
+  </h2>
+
+  <p class="error" *ngIf="errorMessage">
+    {{ errorMessage }}
+  </p>
+
+  <form [formGroup]="studentForm" (ngSubmit)="onSubmit()">
+
+    <label for="fullName">Full Name</label>
+
+    <input
+      id="fullName"
+      type="text"
+      formControlName="fullName"
+      placeholder="Enter full name"
+    />
+
+    <small
+      *ngIf="
+        studentForm.get('fullName')?.invalid &&
+        studentForm.get('fullName')?.touched
+      "
+    >
+      Name is required and must contain at least 2 characters.
+    </small>
+
+    <label for="email">Email</label>
+
+    <input
+      id="email"
+      type="email"
+      formControlName="email"
+      placeholder="Enter email"
+    />
+
+    <small
+      *ngIf="
+        studentForm.get('email')?.invalid &&
+        studentForm.get('email')?.touched
+      "
+    >
+      Please enter a valid email address.
+    </small>
+
+    <label for="course">Course</label>
+
+    <select id="course" formControlName="course">
+      <option value="">Select Course</option>
+      <option value="Java">Java</option>
+      <option value="Python">Python</option>
+      <option value="Angular">Angular</option>
+      <option value="Data Engineering">Data Engineering</option>
+    </select>
+
+    <small
+      *ngIf="
+        studentForm.get('course')?.invalid &&
+        studentForm.get('course')?.touched
+      "
+    >
+      Please select a course.
+    </small>
+
+    <label for="age">Age</label>
+
+    <input
+      id="age"
+      type="number"
+      formControlName="age"
+      placeholder="Enter age"
+    />
+
+    <small
+      *ngIf="
+        studentForm.get('age')?.invalid &&
+        studentForm.get('age')?.touched
+      "
+    >
+      Age must be between 16 and 100.
+    </small>
+
+    <button
+      type="submit"
+      [disabled]="!!errorMessage && errorMessage === 'Student not found.'"
+    >
+      {{ isEditMode ? 'Update Student' : 'Add Student' }}
+    </button>
+
+  </form>
+
+</div>

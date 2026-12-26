@@ -1,59 +1,86 @@
-# StudentManagementUi
+# Student Management System
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.2.
+## Assignment 1: Angular Frontend Development
 
-## Development server
+### Project Description
 
-To start a local development server, run:
+This project is a Student Management System developed using Angular.
 
-```bash
-ng serve
-```
+It allows users to register students and manage their information.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Technologies Used
 
-## Code scaffolding
+- Angular
+- TypeScript
+- HTML
+- CSS
+- Node.js
+- Angular CLI
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Features
 
-```bash
-ng generate component component-name
-```
+1. Dashboard
+2. Add Student
+3. View Students
+4. Search Students
+5. Edit Student
+6. Delete Student
+7. Form Validation
+8. Responsive User Interface
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Student Details
 
-```bash
-ng generate --help
-```
+Each student has the following information:
 
-## Building
+- Student ID
+- Full Name
+- Email
+- Course
+- Age
 
-To build the project run:
+## How to Run
 
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+### Step 1: Install Dependencies
 
 ```bash
-ng e2e
+npm install
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+### Step 2: Start Angular
 
-## Additional Resources
+```bash
+ng serve -o
+```
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+### Step 3: Open the Application
+
+Open:
+
+http://localhost:4200/
+
+## Application Architecture
+
+The project contains:
+
+- Student Model
+- StudentService
+- Dashboard Component
+- Student Form Component
+- Student List Component
+- Angular Routing
+
+## Data Storage
+
+The application uses in-memory data.
+
+Student records are reset after a full browser refresh.
+
+## Screenshots
+
+Screenshots are available in the screenshots folder.
+
+## Assignment
+
+Assignment 1: Angular Frontend
+
+Project: Student Management System

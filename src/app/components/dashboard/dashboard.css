@@ -1,0 +1,18 @@
+.dashboard {
+  text-align: center;
+  padding: 30px;
+}
+
+.card {
+  background-color: #e3f2fd;
+  padding: 30px;
+  margin: 20px auto;
+  max-width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #cccccc;
+}
+
+.card h1 {
+  color: #1976d2;
+  font-size: 40px;
+}
